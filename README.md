@@ -32,4 +32,4 @@ The application works completely offline, ensuring your sensitive financial data
 Get the latest version of the application for your operating system from the releases page:
 
 👉 **[Download from Releases](../../releases)**
-      
+       
